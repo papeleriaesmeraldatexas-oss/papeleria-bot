@@ -1,0 +1,5 @@
+flask
+requests
+pymupdf
+pillow
+python-docx
